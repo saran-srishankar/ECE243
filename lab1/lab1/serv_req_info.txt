@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<internal_error>
+	<sub_system>ERR</sub_system>
+	<callstack>	0x7ffa32d532dc: CCL_ERR + 0x132dc (?name@ERR_UNWINDER_TESTER@@SAPEBDXZ + 0x22c)
+	0x7ff9a3d2c8d0: dni_dms + 0x13c8d0 (?should_import_from_qdb@DMS_HANDLE_UTILS@@YA_NVDMS_HANDLE@@@Z + 0x6a0)
+	0x7ff9a3de02f1: dni_dms + 0x1f02f1 (?should_import_from_qdb@DMS_HANDLE_UTILS@@YA_NVDMS_HANDLE@@@Z + 0xb40c1)
+	0x7ffa3b03107f: VCRUNTIME140_1 + 0x107f
+	0x7ffa3b0326f4: VCRUNTIME140_1 + 0x26f4 (__NLG_Return2 + 0x15a4)
+	0x7ffa527b1cd5: ntdll + 0xa1cd5 (RtlCaptureContext2 + 0x4a5)
+	0x7ff9a3d2c9ad: dni_dms + 0x13c9ad (?should_import_from_qdb@DMS_HANDLE_UTILS@@YA_NVDMS_HANDLE@@@Z + 0x77d)
+	0x7ffa52729a1c: ntdll + 0x19a1c (RtlActivateActivationContextUnsafeFast + 0x11c)
+	0x7ffa5277d2f6: ntdll + 0x6d2f6 (LdrGetProcedureAddressEx + 0x2d6)
+	0x7ffa5277d089: ntdll + 0x6d089 (LdrGetProcedureAddressEx + 0x69)
+	0x7ffa5277d10f: ntdll + 0x6d10f (LdrGetProcedureAddressEx + 0xef)
+	0x7ffa5277d10f: ntdll + 0x6d10f (LdrGetProcedureAddressEx + 0xef)
+	0x7ffa5277d10f: ntdll + 0x6d10f (LdrGetProcedureAddressEx + 0xef)
+	0x7ffa5277d10f: ntdll + 0x6d10f (LdrGetProcedureAddressEx + 0xef)
+	0x7ffa527e3d71: ntdll + 0xd3d71 (LdrInitShimEngineDynamic + 0x3871)
+	0x7ffa52785dea: ntdll + 0x75dea (LdrInitializeThunk + 0x1da)
+	0x7ffa52785c72: ntdll + 0x75c72 (LdrInitializeThunk + 0x62)
+	0x7ffa52785c1d: ntdll + 0x75c1d (LdrInitializeThunk + 0xd)
+</callstack>
+	<error>*** Fatal Error: Program termination requested</error>
+	<date>Thu Jan 29 16:08:55 2026
+</date>
+	<version>Version 24.1.0 Build 115 03/21/2024 SC Pro Edition</version>
+</internal_error>
