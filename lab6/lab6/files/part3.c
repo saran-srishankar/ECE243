@@ -7,12 +7,6 @@
 // SAMPLING_FREQ is number of samples per second
 #define SAMPLING_FREQ 50000
 
-// // INTERVAL_TIMER_FREQ is number of ticks per second on DE1-SOC interval timer
-// #define INTERVAL_TIMER_FREQ 100000000
-
-// // CYCLES_PER_SAMPLE is number of interval timer ticks per sample 
-// #define CYCLES_PER_SAMPLE ((INTERVAL_TIMER_FREQ) / (SAMPLING_FREQ))
-
 // HIGH is largest signed 24-bit number. Represents high value of square wave
 #define HIGH 0x7fffff
 
@@ -24,9 +18,6 @@
 #define AUDIO_BASE 0xff203040
 
 int main() {
-    // set up interval timer to count continuously
-    // timer_setup();
-
     while (1) {
         // read value of switches
         int switches;
@@ -38,25 +29,9 @@ int main() {
 
         make_wave(frequency);
     }
+
+    return 0;
 }
-
-// /*  timer_setup
-//     Set up and start interval timer to continuously count down from CYCLES_PER_SAMPLE. */
-// void timer_setup(void) {
-//     volatile int *timer_ptr = (int *)(TIMER_BASE);
-
-//     // load CYCLES_PER_SAMPLE into interval timer
-//     int value = CYCLES_PER_SAMPLE;
-
-//     int low_16 = value & 0xffff;            // low 16 bits
-//     int high_16 = (value >> 16) & 0xffff;   // high 16 bits
-
-//     *(timer_ptr + 2) = low_16;              // load low 16 bits into start value low reg
-//     *(timer_ptr + 3) = high_16;             // load high 16 bits into start value high reg
-
-//     // set START (bit 2) and CONT (bit 1) on in control reg of timer
-//     *(timer_ptr + 1) = 0b0110;
-// }
 
 /*  read_switches
     Stores value of switches into `switches`.
